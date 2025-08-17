@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Post</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="back" href="index.html">← Back</a>
+  <main class="container">
+    <article id="post"></article>
+  </main>
+  <script type="module" src="post.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blog - Post</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="index.html">⬅ Back to Home</a>
+  <h1 id="postTitle"></h1>
+  <p id="postContent"></p>
+
+  <script src="app.js"></script>
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const id = urlParams.get("id");
+
+    fetchPostById(id);
+  </script>
+</body>
+</html>

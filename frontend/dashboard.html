@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="back" href="index.html">← Home</a>
+  <main class="container">
+    <section class="card">
+      <h2>Create Post</h2>
+      <input id="newTitle" placeholder="Title" />
+      <input id="newAuthor" placeholder="Author" />
+      <input id="newTags" placeholder="Tags (comma separated)" />
+      <textarea id="newContent" placeholder="Content"></textarea>
+      <button id="createBtn">Create</button>
+    </section>
+
+    <section class="card">
+      <h2>Update Post</h2>
+      <input id="updateId" placeholder="Post ID" />
+      <input id="updateTitle" placeholder="Title" />
+      <input id="updateAuthor" placeholder="Author" />
+      <input id="updateTags" placeholder="Tags (comma separated)" />
+      <textarea id="updateContent" placeholder="Content"></textarea>
+      <button id="updateBtn">Update</button>
+    </section>
+
+    <section class="card">
+      <h2>Delete Post</h2>
+      <input id="deleteId" placeholder="Post ID" />
+      <button id="deleteBtn">Delete</button>
+    </section>
+
+    <section class="card">
+      <h2>Posts</h2>
+      <div id="posts"></div>
+    </section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

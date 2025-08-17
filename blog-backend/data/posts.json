@@ -1,0 +1,52 @@
+{
+  "posts": [
+    {
+      "id": "a0c8b2b5-5f5d-4a9c-9f4f-111111111111",
+      "title": "Welcome to the Blog",
+      "content": "This is the first seeded post. You can create, read, update, and delete posts via the API.",
+      "author": "Coach",
+      "tags": [
+        "intro",
+        "api"
+      ],
+      "createdAt": "2024-01-01T10:00:00.000Z",
+      "updatedAt": "2024-01-01T10:00:00.000Z"
+    },
+    {
+      "id": "b1d9c3e2-6a7b-4f1c-8e2d-222222222222",
+      "title": "How to Use the API",
+      "content": "This post shows examples of calling the blog API from a frontend application. It includes examples for GET, POST, PUT and DELETE.",
+      "author": "Admin",
+      "tags": [
+        "guide",
+        "api",
+        "examples"
+      ],
+      "createdAt": "2024-02-05T08:30:00.000Z",
+      "updatedAt": "2024-02-05T08:30:00.000Z"
+    },
+    {
+      "id": "c2e3f4a5-7b8c-4d2e-9a3b-333333333333",
+      "title": "Tips for Writing Great Posts",
+      "content": "Short, actionable tips on crafting readable and engaging blog posts. Keep paragraphs short and include examples.",
+      "author": "Editor",
+      "tags": [
+        "writing",
+        "tips"
+      ],
+      "createdAt": "2024-03-10T12:00:00.000Z",
+      "updatedAt": "2024-03-10T12:00:00.000Z"
+    },
+    {
+      "id": "487d8f21-2390-4d9e-a436-f08530bd1327",
+      "createdAt": "2025-08-17T22:46:49.171Z",
+      "updatedAt": "2025-08-17T22:46:49.171Z",
+      "title": "test1",
+      "content": "it's working just fine",
+      "author": "Salma",
+      "tags": [
+        "testing"
+      ]
+    }
+  ]
+}

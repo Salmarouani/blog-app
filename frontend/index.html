@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html" class="logo">My Blog</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="container">
+    <h1>Welcome to My Blog</h1>
+    <div class="search-container">
+      <input id="searchId" placeholder="Search by ID" />
+      <button id="searchBtn">Go</button>
+    </div>
+  </div>
+
+  <!-- Posts will be injected here -->
+  <main>
+    <section id="posts-container" class="grid"></section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+  <button id="back-to-top" class="btn">Back to Top</button>
+</body>
+</html>
