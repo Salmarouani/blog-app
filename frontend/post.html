@@ -1,37 +1,42 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Post</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <a class="back" href="index.html">← Back</a>
-  <main class="container">
-    <article id="post"></article>
-  </main>
-  <script type="module" src="post.js"></script>
-</body>
-</html>
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Blog - Post</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post Details - MyBlog</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 <body>
-  <a href="index.html">⬅ Back to Home</a>
-  <h1 id="postTitle"></h1>
-  <p id="postContent"></p>
 
-  <script src="app.js"></script>
-  <script>
-    const urlParams = new URLSearchParams(window.location.search);
-    const id = urlParams.get("id");
+  <!-- Header -->
+  <header>
+    <nav class="container">
+      <a href="index.html" class="logo">MyBlog</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dashboard.html" class="btn">Dashboard</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    fetchPostById(id);
-  </script>
+  <!-- Post Content -->
+  <main class="container">
+    <div class="post-details-card">
+      <div id="post-content">
+        <!-- Post will be injected here -->
+      </div>
+      <hr>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 MyBlog. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="post.js"></script>
 </body>
 </html>

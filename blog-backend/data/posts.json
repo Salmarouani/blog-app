@@ -23,7 +23,7 @@
         "examples"
       ],
       "createdAt": "2024-02-05T08:30:00.000Z",
-      "updatedAt": "2024-02-05T08:30:00.000Z"
+      "updatedAt": "2025-08-18T00:18:15.015Z"
     },
     {
       "id": "c2e3f4a5-7b8c-4d2e-9a3b-333333333333",
@@ -36,17 +36,6 @@
       ],
       "createdAt": "2024-03-10T12:00:00.000Z",
       "updatedAt": "2024-03-10T12:00:00.000Z"
-    },
-    {
-      "id": "487d8f21-2390-4d9e-a436-f08530bd1327",
-      "createdAt": "2025-08-17T22:46:49.171Z",
-      "updatedAt": "2025-08-17T22:46:49.171Z",
-      "title": "test1",
-      "content": "it's working just fine",
-      "author": "Salma",
-      "tags": [
-        "testing"
-      ]
     }
   ]
 }
